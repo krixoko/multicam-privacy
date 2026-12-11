@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Datenschutzerklärung für Multi Cam Monitor – IP Cam DVR</title>
+  <link rel="canonical" href="https://krixoko.github.io/multicam-privacy/de.html">
+  <link rel="alternate" hreflang="de" href="https://krixoko.github.io/multicam-privacy/de.html">
+  <link rel="alternate" hreflang="en" href="https://krixoko.github.io/multicam-privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/multicam-privacy/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ECECEA; --fg: #0E0E0E; --muted: #45484A; --accent: #1F5C49;
+      --hairline: rgba(14, 14, 14, 0.14);
+      font: 17px/1.65 system-ui, -apple-system, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0E0F0F; --fg: #EDEDEA; --muted: #A9ABA8; --accent: #56C597; --hairline: rgba(237, 237, 234, 0.14); }
+    }
+    body { max-width: 46rem; margin: 2.5rem auto; padding: 0 1.25rem 3rem; background: var(--bg); color: var(--fg); }
+    nav { display: flex; justify-content: flex-end; padding-bottom: 1rem; border-bottom: 1px solid var(--hairline); margin-bottom: 1.75rem; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .meta { color: var(--muted); }
+    address { font-style: normal; }
+    code { font-size: .9em; }
+  </style>
+</head>
+<body>
+<nav><a href="./" hreflang="en">English</a></nav>
+<main>
+  <h1>Datenschutzerklärung für Multi Cam Monitor – IP Cam DVR</h1>
+  <p class="meta">Stand: 11. Dezember 2026</p>
+
+  <h2>Verantwortlicher und Kontakt</h2>
+  <address>
+    Alex Ovcinnikov<br>
+    c/o IP-Management #6542<br>
+    Ludwig-Erhard-Straße 18<br>
+    20459 Hamburg, Deutschland<br>
+    <a href="mailto:kroxoko@gmail.com">kroxoko@gmail.com</a>
+  </address>
+
+  <h2>Was die App tut</h2>
+  <p>Multi Cam Monitor zeigt das Livebild von Netzwerkkameras, die Sie hinzufügen (RTSP, ONVIF, HTTP/MJPEG, Einzelbilder und HLS), zeichnet sie auf Ihrem Gerät auf, erkennt Bewegung und zeigt an, was sich bewegt hat. Die App hat kein Benutzerkonto und keinen Server des Entwicklers. Video, Ton, Ereignisse, Kameraadressen und Passwörter werden nie an den Entwickler übertragen.</p>
+
+  <h2>Kameras, Passwörter, Aufnahmen und Ereignisse bleiben auf Ihrem Gerät</h2>
+  <ul>
+    <li><strong>Kameraliste:</strong> Namen, Adressen, Ports sowie Benutzernamen und Passwörter Ihrer Kameras liegen im privaten App-Speicher auf Ihrem Gerät. Passwörter sind mit einem Schlüssel im Android Keystore verschlüsselt und werden nur an die zugehörige Kamera gesendet. Sie sind von Android-Sicherungen und von der Exportdatei der Kameraliste ausgenommen.</li>
+    <li><strong>Aufnahmen</strong> des Rekorders oder der Aufnahmetaste liegen im eigenen Ordner der App auf Ihrem Gerät und werden nach der von Ihnen eingestellten Anzahl Tage und Speichergrenze automatisch gelöscht. Sie verlassen das Gerät nur, wenn Sie sie selbst teilen. Fotos speichert die App unter <em>Bilder/Multi Cam Monitor</em>.</li>
+    <li><strong>Bewegungs- und Objekterkennung</strong> läuft vollständig auf dem Gerät. Bilder Ihrer Kameras werden im Arbeitsspeicher ausgewertet, um Bewegung zu finden und Personen, Fahrzeuge und Tiere mit einem Modell auf dem Gerät zu erkennen (LiteRT, bereitgestellt über Google Play-Dienste). Gespeichert wird nur das Ergebnis (Zeit, Kamera, Art, Wert) in der Ereignisliste der App. Kein Bild wird hochgeladen.</li>
+    <li><strong>Netzwerksuche:</strong> Die Kamerasuche sendet ONVIF-Suchnachrichten und kurze Verbindungsprüfungen nur an Geräte in Ihrem lokalen Netzwerk, um Kameras und ihre Stream-Adressen zu finden.</li>
+    <li><strong>Sicherungsdateien</strong> der Kameraliste (ohne Passwörter) werden nur dort gespeichert, wo Sie es auswählen.</li>
+  </ul>
+
+  <h2>Berechtigungen auf dem Gerät</h2>
+  <ul>
+    <li><strong>Netzwerk (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>):</strong> Verbindung zu Ihren Kameras, lokale Kamerasuche sowie Google AdMob, User Messaging Platform, Play Billing und die Erkennungslaufzeit aus den Google Play-Diensten.</li>
+    <li><strong>Vordergrunddienst (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>), Wake-Lock (<code>WAKE_LOCK</code>) und Benachrichtigungen (<code>POST_NOTIFICATIONS</code>):</strong> halten den von Ihnen gestarteten Rekorder bei ausgeschaltetem Bildschirm am Laufen, zeigen seinen Status mit einer Stopp-Taste und melden Bewegung, Personen, Fahrzeuge, Tiere oder ausgefallene Kameras, wenn Sie diese Hinweise einschalten.</li>
+    <li><strong>Start nach Neustart (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> startet den Rekorder nach einem Neustart oder App-Update wieder, nur wenn er vorher lief und die Einstellung aktiv ist.</li>
+    <li><strong>Speicher (<code>WRITE_EXTERNAL_STORAGE</code>, nur Android 8 und 9):</strong> um auf diesen älteren Versionen Fotos im Bilderordner zu speichern.</li>
+  </ul>
+  <p>Die App nutzt weder Kamera noch Mikrofon des Telefons und fordert keinen Zugriff auf Standort, Kontakte, Konten, Fotos oder Dateien anderer Apps an.</p>
+
+  <h2>Werbung und Einwilligung</h2>
+  <p>Die kostenlose Version zeigt einen verankerten adaptiven Google-AdMob-Banner nur unter der Ereignisliste, der Kameraliste und in den Einstellungen, nie über Livebild, Aufnahmen oder Vollbildansichten. Google kann IP-Adressen, ungefähren Standort, Geräte- oder Werbe-IDs, Interaktionen mit Anzeigen und Diagnosedaten verarbeiten, um Anzeigen auszuliefern, zu messen und Missbrauch zu verhindern. Siehe <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a> und <a href="https://policies.google.com/technologies/partner-sites?hl=de">wie Google Daten aus Partner-Apps nutzt</a>.</p>
+  <p>Die Google User Messaging Platform prüft beim Start, ob in Ihrer Region eine Einwilligung nötig ist. Anzeigen werden erst angefordert, wenn diese Prüfung es zulässt (Art. 6 Abs. 1 lit. a DSGVO, soweit eine Einwilligung erforderlich ist). Wo Datenschutzoptionen gelten, können Sie Ihre Auswahl jederzeit unter <strong>Einstellungen → Datenschutzoptionen für Werbung</strong> prüfen oder widerrufen.</p>
+
+  <h2>Einmalkauf (Werbung entfernen)</h2>
+  <p>Google Play wickelt den optionalen Einmalkauf <em>Werbung entfernen</em> (<code>remove_ads</code>) über Ihr Google-Play-Konto ab. Die App erhält nur die Kaufbestätigung und den Berechtigungsstatus, um den Banner zu entfernen (Art. 6 Abs. 1 lit. b DSGVO). Zahlungsdaten bleiben bei Google Play. Alle Funktionen sind auch ohne Kauf nutzbar.</p>
+
+  <h2>Löschung, Kinder und Ihre Rechte</h2>
+  <p>Sie können Kameras, Aufnahmen und Ereignisse jederzeit in der App löschen oder alle App-Daten entfernen, indem Sie den App-Speicher leeren oder die App deinstallieren; Aufnahmen im App-Ordner werden dabei mit entfernt. Fotos und Dateien, die Sie anderswo gespeichert oder geteilt haben, bleiben dort. Die App richtet sich nicht an Kinder unter 13 Jahren (oder dem jeweils geltenden Mindestalter).</p>
+  <p>GitHub Pages hostet diese Seite und verarbeitet technische Verbindungsdaten wie IP-Adressen; diese Seite nutzt keine Analyse- oder Werbeskripte. Wenn Sie dem Verantwortlichen schreiben, werden Ihre Adresse und Nachricht nur zur Beantwortung verwendet. Nach der DSGVO haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde.</p>
+</main>
+</body>
+</html>
